@@ -1,13 +1,13 @@
 {% set name = "psimpy" %}
-{% set version = "1.0.1" %}
+{% set version = "1.0.2" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/psimpy-{{ version }}.tar.gz
-  sha256: 6fb156ab9df3dc45b83f098f06fd25f4f3bf3a5789d312bffcbfac48e71d3239
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/psimpy-{{ version }}.tar.gz
+  sha256: e584ab105ab71069ad8572b281b0e5ba3f6a2a39cc561b7b6ab14faf31f56bd3
 
 build:
   noarch: python
